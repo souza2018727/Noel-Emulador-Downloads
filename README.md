@@ -6,11 +6,11 @@ Emulador Android para Windows 10/11 de 64 bits.
 
 **[Baixar o Noel Emulador — versão mais recente](https://github.com/souza2018727/Noel-Emulador-Downloads/releases/latest)**
 
-Versão atual: **0.1.4 · instalador r1**.
+Versão atual: **0.1.5 · instalador r1**.
 
-[Download direto do instalador 0.1.4](https://github.com/souza2018727/Noel-Emulador-Downloads/releases/download/v0.1.4/Noel-Emulador-Setup-Online-0.1.4-r1.exe) · aproximadamente 2,85 MB.
+[Download direto do instalador 0.1.5](https://github.com/souza2018727/Noel-Emulador-Downloads/releases/download/v0.1.5/Noel-Emulador-Setup-Online-0.1.5-r1.exe) · aproximadamente 2,85 MB.
 
-Na página da versão, baixe o arquivo **`Noel-Emulador-Setup-Online-0.1.4-r1.exe`**. Os pacotes `.7z` e os manifestos são usados automaticamente pelo instalador.
+Na página da versão, baixe o arquivo **`Noel-Emulador-Setup-Online-0.1.5-r1.exe`**. Os pacotes `.7z` e os manifestos são usados automaticamente pelo instalador.
 
 ## Instalar pela primeira vez
 
@@ -64,6 +64,7 @@ O resumo mostra o que será baixado, o que será mantido e o tamanho necessário
 - Perfis por aplicativo, atalhos e registro de falhas.
 - Ajustes de desempenho e aparência.
 - Bloqueio de anúncios por DNS para apps compatíveis.
+- ADB exclusivo encerrado ao fechar o Noel, preservando o ADB de outras ferramentas.
 - Desinstalação com opção de manter os dados ou removê-los mediante confirmação.
 
 A compatibilidade e o desempenho variam conforme o app e o PC.
